@@ -7,4 +7,3 @@
 ## About me
 
 - ✨ Interested in **world models**, **embodied action generation**, and **generative modeling on the SE(3) manifold**
-- 🧰 Coding in **MATLAB** & **Python**
